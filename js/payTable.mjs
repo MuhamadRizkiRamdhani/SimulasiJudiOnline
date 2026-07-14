@@ -1,0 +1,67 @@
+import {
+  AllSame,
+  AnyBar,
+  BARx1,
+  BARx2,
+  BARx3,
+  Cherry,
+  CherryOrSeven,
+  LineFive,
+  LineFour,
+  LineOne,
+  LineThree,
+  LineTwo,
+  Seven,
+} from './constants.js';
+
+export const payTable = Object.freeze({
+  [BARx1]: {
+    [LineOne]: 0.2,
+    [LineTwo]: 0.3,
+    [LineThree]: 0.4,
+    [LineFour]: 0.5,
+    [LineFive]: 0.6,
+  },
+  [BARx2]: {
+    [LineOne]: 0.3,
+    [LineTwo]: 0.4,
+    [LineThree]: 0.5,
+    [LineFour]: 0.6,
+    [LineFive]: 0.7,
+  },
+  [BARx3]: {
+    [LineOne]: 0.4,
+    [LineTwo]: 0.5,
+    [LineThree]: 0.6,
+    [LineFour]: 0.7,
+    [LineFive]: 0.8,
+  },
+  [Seven]: {
+    [LineOne]: 1,
+    [LineTwo]: 1.5,
+    [LineThree]: 2,
+    [LineFour]: 2.5,
+    [LineFive]: 3,
+  },
+  [Cherry]: {
+    [LineOne]: 2,
+    [LineTwo]: 3,
+    [LineThree]: 4,
+    [LineFour]: 5,
+    [LineFive]: 6,
+  },
+  [CherryOrSeven]: {
+    [LineOne]: 0.8,
+    [LineTwo]: 1.2,
+    [LineThree]: 1.6,
+    [LineFour]: 2,
+    [LineFive]: 2.4,
+  },
+  [AnyBar]: {
+    [LineOne]: 0.1,
+    [LineTwo]: 0.2,
+    [LineThree]: 0.3,
+    [LineFour]: 0.4,
+    [LineFive]: 0.5,
+  },
+});
